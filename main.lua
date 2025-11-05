@@ -33,7 +33,7 @@ end
 
 local install_ios = function(path)
     local cmd = Command("ideviceinstaller")
-    cmd = cmd:arg("-i")
+    cmd = cmd:arg("install")
     cmd = cmd:arg(tostring(path))
 
     local output, err = cmd
